@@ -1,11 +1,749 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Boluwatife Adetunji | Content Writer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boluwatife Adetunji is a content writer creating thoughtful, research-driven content that helps businesses communicate clearly.">
+  <meta name="theme-color" content="#2C3746">
+  <title>Boluwatife Adetunji | Content Writer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #2C3746;
+      --blue-light: #394656;
+      --ivory: #F2EFE8;
+      --paper: #FAF8F3;
+      --amber: #C99A6B;
+      --ink: #28313B;
+      --muted: #73777A;
+      --line: #DDD8CE;
+      --white: #FFFFFF;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 88%);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      color: var(--amber);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    /* Navigation */
+    header {
+      background: var(--blue);
+      color: var(--ivory);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      letter-spacing: 0.3px;
+    }
+
+    .logo span {
+      color: var(--amber);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.88rem;
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--amber);
+    }
+
+    .nav-contact {
+      border: 1px solid var(--amber);
+      padding: 9px 17px;
+      border-radius: 3px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid rgba(255,255,255,0.35);
+      background: transparent;
+      color: var(--ivory);
+      padding: 8px 12px;
+      border-radius: 3px;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--blue);
+      color: var(--ivory);
+      padding: 112px 0 120px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border: 1px solid rgba(201,154,107,0.2);
+      border-radius: 50%;
+      right: -120px;
+      bottom: -190px;
+      box-shadow: 0 0 0 35px rgba(201,154,107,0.035),
+                  0 0 0 70px rgba(201,154,107,0.025);
+    }
+
+    .hero-content {
+      max-width: 760px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      margin: 20px 0;
+      letter-spacing: -1.5px;
+    }
+
+    .hero h1 span {
+      color: var(--amber);
+    }
+
+    .hero-role {
+      color: #D5D3CD;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 20px;
+    }
+
+    .hero-description {
+      max-width: 590px;
+      color: #D7D9DC;
+      font-size: 1.08rem;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 3px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      background: var(--amber);
+      color: #202833;
+    }
+
+    .button-outline {
+      border: 1px solid rgba(242,239,232,0.55);
+      color: var(--ivory);
+    }
+
+    /* General sections */
+    section {
+      padding: 94px 0;
+    }
+
+    .section-heading {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      margin: 12px 0 18px;
+    }
+
+    .section-intro {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* About */
+    .about {
+      background: var(--ivory);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.5fr;
+      gap: 75px;
+      align-items: start;
+    }
+
+    .about-label {
+      border-left: 2px solid var(--amber);
+      padding-left: 20px;
+      margin-top: 12px;
+    }
+
+    .about-label p {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      line-height: 1.5;
+    }
+
+    .about-copy p {
+      color: #62666A;
+      margin-bottom: 18px;
+    }
+
+    .about-copy strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Approach */
+    .approach {
+      background: var(--paper);
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 42px;
+    }
+
+    .approach-card {
+      border: 1px solid var(--line);
+      padding: 28px;
+      background: var(--white);
+    }
+
+    .card-number {
+      color: var(--amber);
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      margin-bottom: 18px;
+    }
+
+    .approach-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+    }
+
+    .approach-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    /* Work */
+    .work {
+      background: var(--ivory);
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 42px;
+    }
+
+    .work-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      min-height: 255px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .work-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(44,55,70,0.07);
+    }
+
+    .work-type {
+      color: #9A7958;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .work-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .work-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 24px;
+    }
+
+    .work-link {
+      color: #80603F;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-top: auto;
+    }
+
+    .work-link span {
+      margin-left: 5px;
+    }
+
+    /* Services */
+    .services {
+      background: var(--paper);
+    }
+
+    .services-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 50px;
+      margin-top: 35px;
+    }
+
+    .service-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .service-item h3 {
+      font-size: 1.25rem;
+      margin-bottom: 7px;
+    }
+
+    .service-item p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Contact */
+    .contact {
+      background: var(--blue);
+      color: var(--ivory);
+      text-align: center;
+    }
+
+    .contact .section-intro {
+      color: #D2D4D6;
+      margin: 0 auto;
+    }
+
+    .contact .section-heading {
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact-details {
+      margin-top: 30px;
+    }
+
+    .contact-details a {
+      color: var(--amber);
+      border-bottom: 1px solid rgba(201,154,107,0.5);
+      padding-bottom: 4px;
+    }
+
+    footer {
+      background: #222C38;
+      color: #C7C9CA;
+      padding: 22px 0;
+      font-size: 0.82rem;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* Mobile */
+    @media (max-width: 760px) {
+      nav {
+        min-height: 68px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--blue);
+        padding: 20px 6%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero {
+        padding: 85px 0 95px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.8rem, 12vw, 4rem);
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .approach-grid,
+      .work-grid,
+      .services-list {
+        grid-template-columns: 1fr;
+      }
+
+      .approach-card,
+      .work-card {
+        padding: 25px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Welcome to my portfolio</h1>
+
+  <header>
+    <div class="container">
+      <nav aria-label="Main navigation">
+        <a class="logo" href="#home">Boluwatife<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+          Menu
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">My Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a class="nav-contact" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <p class="eyebrow">Welcome to my portfolio</p>
+
+          <h1>Boluwatife<br><span>Adetunji.</span></h1>
+
+          <p class="hero-role">
+            Content Writer | Research-Driven Content &amp; Digital Marketing
+          </p>
+
+          <p class="hero-description">
+            Helping businesses communicate clearly through thoughtful,
+            research-driven content.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work</a>
+            <a class="button button-outline" href="#contact">Let's connect</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">A little about me</p>
+          <div class="about-label">
+            <p>Good content starts with understanding what needs to be said — and who needs to hear it.</p>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <h2 class="section-heading">Writing with clarity and purpose.</h2>
+
+          <p>
+            Hey, I'm <strong>Boluwatife</strong>, a content writer interested
+            in helping businesses communicate their ideas, explain what they
+            offer and connect with the people they want to reach.
+          </p>
+
+          <p>
+            My approach combines research, careful writing and an understanding
+            of the audience. I believe useful content should do more than fill
+            a page; it should answer questions, make information easier to
+            understand and give readers a reason to engage.
+          </p>
+
+          <p>
+            I'm continually developing my knowledge of content strategy and
+            digital marketing, with a particular interest in how businesses
+            can improve their online presence and visibility.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach">
+      <div class="container">
+        <p class="eyebrow">How I work</p>
+        <h2 class="section-heading">Thoughtful work, built around the reader.</h2>
+        <p class="section-intro">
+          Every piece of content should have a clear purpose. These are three
+          principles that guide my approach.
+        </p>
+
+        <div class="approach-grid">
+          <article class="approach-card">
+            <div class="card-number">01</div>
+            <h3>Research first</h3>
+            <p>
+              I take time to understand the topic, gather relevant information
+              and build a clear foundation before writing.
+            </p>
+          </article>
+
+          <article class="approach-card">
+            <div class="card-number">02</div>
+            <h3>Clarity matters</h3>
+            <p>
+              I aim to make ideas easy to follow, using straightforward
+              language and a structure that serves the reader.
+            </p>
+          </article>
+
+          <article class="approach-card">
+            <div class="card-number">03</div>
+            <h3>Purposeful content</h3>
+            <p>
+              I consider the audience and the goal behind each piece, so the
+              writing stays relevant and useful.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="container">
+        <p class="eyebrow">Selected writing</p>
+        <h2 class="section-heading">A look at my work.</h2>
+        <p class="section-intro">
+          A selection of articles and content projects exploring business,
+          online safety and digital visibility.
+        </p>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <p class="work-type">Business · Digital visibility</p>
+            <h3>Your Business Is Online, But Can Customers Actually Find You?</h3>
+            <p>
+              An article exploring why having an online presence is not enough
+              and how businesses can become easier for potential customers to discover.
+            </p>
+            <a class="work-link"
+               href="https://medium.com/@adetunjiboluwatife55/your-business-is-online-but-can-customers-actually-find-you-41ddf58e26bb"
+               target="_blank" rel="noopener noreferrer">Read article <span>↗</span></a>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Personal finance</p>
+            <h3>How to Choose a Savings App in Nigeria: The Features That Matter</h3>
+            <p>
+              A practical article helping readers understand what to consider
+              before trusting a savings app with their money.
+            </p>
+            <a class="work-link"
+               href="https://medium.com/@adetunjiboluwatife55/how-to-choose-a-savings-app-in-nigeria-the-features-that-matter-fc30e01d957c"
+               target="_blank" rel="noopener noreferrer">Read article <span>↗</span></a>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Online shopping · Consumer safety</p>
+            <h3>How to Spot a Fake Online Store in Nigeria Before You Pay</h3>
+            <p>
+              An article about spotting fake online stores and taking a more
+              careful approach to shopping online.
+            </p>
+            <a class="work-link"
+               href="https://medium.com/@adetunjiboluwatife55/how-to-spot-a-fake-online-store-in-nigeria-before-you-pay-c539285945fd"
+               target="_blank" rel="noopener noreferrer">Read article <span>↗</span></a>
+          </article>
+
+          <article class="work-card">
+            <p class="work-type">Content strategy · Local business</p>
+            <h3>Kumelloh Cafe: 30-Day Content Strategy</h3>
+            <p>
+              A content planning project developed around a local cafe and
+              workspace, with ideas designed to support its online presence.
+            </p>
+            <a class="work-link"
+               href="https://drive.google.com/file/d/18L75tCxWsAZPQTYF_axTRvqBqJa9g5Vh/view?usp=drivesdk"
+               target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <p class="eyebrow">What I can help with</p>
+        <h2 class="section-heading">Writing and content support.</h2>
+        <p class="section-intro">
+          Clear, research-led content for businesses that want to communicate
+          their value and give their audience useful information.
+        </p>
+
+        <div class="services-list">
+          <article class="service-item">
+            <h3>Blog &amp; Article Writing</h3>
+            <p>Informative, well-structured articles developed around a topic and its intended audience.</p>
+          </article>
+
+          <article class="service-item">
+            <h3>Website Content</h3>
+            <p>Clear website copy that helps visitors understand a business and what it offers.</p>
+          </article>
+
+          <article class="service-item">
+            <h3>SEO Content</h3>
+            <p>Search-aware writing that considers relevant topics, keywords and reader needs.</p>
+          </article>
+
+          <article class="service-item">
+            <h3>Content Research</h3>
+            <p>Topic research and information gathering to support useful, well-informed content.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="eyebrow">Get in touch</p>
+        <h2 class="section-heading">Have a project in mind?</h2>
+        <p class="section-intro">
+          If you're looking for thoughtful content that communicates clearly
+          and serves your audience, I'd be happy to hear from you.
+        </p>
+
+        <div class="contact-details">
+          <a href="mailto:Adetunjiboluwatife55@gmail.com">Adetunjiboluwatife55@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Boluwatife Adetunji. All rights reserved.</p>
+      <p>Content Writer · Research · Digital Marketing</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "Close" : "Menu";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "Menu";
+      });
+    });
+  </script>
+
 </body>
 </html>
